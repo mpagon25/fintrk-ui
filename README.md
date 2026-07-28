@@ -1,56 +1,52 @@
-# Welcome to your Expo app 👋
+# fintrk-ui
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A React Native component library built with Expo, showcased through Storybook. This project serves as a portfolio piece demonstrating reusable UI components, clean architecture, and modern React Native tooling.
 
-## Get started
+## Overview
 
-1. Install dependencies
+`fintrk-ui` is a collection of reusable, themeable UI components for React Native applications, developed and documented using [Storybook](https://storybook.js.org/) for React Native. The goal is to provide a consistent, well-tested component library that can be showcased independently of any specific app.
 
-   ```bash
-   npm install
-   ```
+## Tech Stack
 
-2. Start the app
+- **[Expo](https://expo.dev/)** – React Native framework and tooling
+- **[Expo Router](https://docs.expo.dev/router/introduction/)** – file-based navigation with typed routes
+- **[Storybook](https://storybook.js.org/)** – isolated component development and documentation
+- **TypeScript** – static typing across the codebase
+- **React Compiler** – enabled as an experimental optimization
 
-   ```bash
-   npx expo start
-   ```
+## Getting Started
 
-In the output, you'll find options to open the app in a
+### Prerequisites
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- Node.js (LTS recommended)
+- Xcode (for iOS builds) and/or Android Studio (for Android builds)
+- An iOS/Android device or simulator
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+### Installation
 
 ```bash
-npm run reset-project
+npm install
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### Running the app
 
-### Other setup steps
+Build and run a development client on your device or simulator:
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+```bash
+npm run ios       # builds and runs on iOS
+npm run android   # builds and runs on Android
+```
 
-## Learn more
+Once the development build is installed, start the Metro bundler for day-to-day development:
 
-To learn more about developing your project with Expo, look at the following resources:
+```bash
+npm start
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+You can also run the project in a browser:
 
-## Join the community
+```bash
+npm run web
+```
 
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## Project Structure
