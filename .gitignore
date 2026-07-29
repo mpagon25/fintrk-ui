@@ -45,3 +45,6 @@ example
 # IDE
 .vscode/
 .vscode/*
+
+*storybook.log
+storybook-static
