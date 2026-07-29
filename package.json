@@ -46,7 +46,11 @@
   },
   "devDependencies": {
     "@types/react": "~19.2.2",
+    "nativewind": "^4.2.6",
     "typescript": "~6.0.3"
+  },
+  "peerDependencies": {
+    "nativewind": "^4.2.6",
   },
   "allowScripts": {
     "esbuild@0.28.1": true
